@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Canon / IA — Jeu</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="center">
+    <h1 class="sr-only">Canon ou IA</h1>
+
+    <div id="card" class="card">
+      <div class="image-wrap">
+        <img id="face" alt="Photo aléatoire" src="" />
+      </div>
+
+      <div id="controls" class="controls">
+        <button id="canonBtn" class="btn btn-canon">CANON</button>
+        <button id="iaBtn" class="btn btn-ia">IA</button>
+      </div>
+
+      <div class="status">
+        <span id="count">0</span>/20 images notées
+      </div>
+    </div>
+
+    <div class="hint">Cliquez sur "CANON" si vous pensez que la personne est réelle, "IA" si vous pensez que l'image est générée.</div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Score — Canon / IA</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="center">
+    <div class="results-card">
+      <h2>Votre score</h2>
+      <div id="score" class="score">--%</div>
+
+      <div class="name-entry">
+        <label for="name">Saisissez un pseudo :</label><br/>
+        <input id="name" type="text" placeholder="Votre pseudo" maxlength="30" />
+        <button id="saveBtn" class="btn">Enregistrer</button>
+      </div>
+
+      <h3>Top 5 joueurs</h3>
+      <ol id="leaderboard" class="leaderboard"></ol>
+
+      <div class="results-actions">
+        <button id="playAgain" class="btn">Rejouer</button>
+        <button id="clearBoard" class="btn btn-danger">Réinitialiser classement</button>
+      </div>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
